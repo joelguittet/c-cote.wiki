@@ -2,6 +2,8 @@
 
 The purpose of this page is to present briefly the global architecture of the c-cote library. This can be useful to understand the implementation, use it to port the library to another language...
 
+Cote is based on [discover](https://github.com/joelguittet/c-discover/wiki/Architecture-of-the-library) and [axon](https://github.com/joelguittet/c-axon/wiki/Architecture-of-the-library) architectures.
+
 ## Architecture
 
 The following schema illustrates how the library is implemented.
