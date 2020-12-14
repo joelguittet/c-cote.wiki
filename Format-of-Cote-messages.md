@@ -10,7 +10,7 @@ Discover message is a discover Hello message with a specific advertisement objec
    "event":"hello",
    "pid":"30b0b13a-92fb-48fc-9384-ef83f254d5d5",
    "iid":"e9ca2668-d51c-4344-9741-f11733a09cf3",
-   "hostName":"plc",
+   "hostName":"kubuntu-VirtualBox",
    "data":{
       "isMaster":false,
       "isMasterEligible":true,
