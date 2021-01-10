@@ -31,7 +31,6 @@ SRC_URI = " \
 "
 
 BBCLASSEXTEND = "native nativesdk"
-
 ```
 
 ```
@@ -61,5 +60,4 @@ SRC_URI = " \
 "
     
 BBCLASSEXTEND = "native nativesdk"
-
 ```
