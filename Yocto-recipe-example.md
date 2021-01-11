@@ -22,8 +22,8 @@ RDEPENDS_${PN} += "cjson discover axon amp"
 do_compile[depends] = "cjson:do_populate_sysroot discover:do_populate_sysroot axon:do_populate_sysroot amp:do_populate_sysroot"
 
 # Flags
-CFLAGS += " -I${STAGING_DIR_TARGET}/usr/include/cjson/ -I${STAGING_DIR_TARGET}/usr/include/discover/ -I${STAGING_DIR_TARGET}/usr/include/axon/ -I${STAGING_DIR_TARGET}/usr/include/amp/"
-CXXFLAGS += " -I${STAGING_DIR_TARGET}/usr/include/cjson/ -I${STAGING_DIR_TARGET}/usr/include/discover/ -I${STAGING_DIR_TARGET}/usr/include/axon/ -I${STAGING_DIR_TARGET}/usr/include/amp/"
+CFLAGS += " -I${STAGING_DIR_TARGET}/usr/include/cjson/"
+CXXFLAGS += " -I${STAGING_DIR_TARGET}/usr/include/cjson/"
 
 # Sources
 SRC_URI = " \
